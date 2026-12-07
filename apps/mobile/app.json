@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "ESSDRIVE VPP",
+    "slug": "essdrive-vpp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a1020"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a1020"
+      }
+    }
+  }
+}

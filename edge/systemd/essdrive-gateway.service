@@ -1,0 +1,16 @@
+[Unit]
+Description=ESSDRIVE IoT Gateway Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=essdrive
+WorkingDirectory=/opt/essdrive/edge
+EnvironmentFile=/opt/essdrive/edge/.env
+ExecStart=/opt/essdrive/edge/.venv/bin/python /opt/essdrive/edge/gateway_agent.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
